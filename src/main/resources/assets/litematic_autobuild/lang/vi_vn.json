@@ -1,0 +1,18 @@
+{
+  "litematic_autobuild.prefix": "[Xây] ",
+  "litematic_autobuild.stopped": "Đã dừng.",
+  "litematic_autobuild.read_error": "Không đọc được Litematica: %s",
+  "litematic_autobuild.no_placement": "Hãy chọn một schematic placement đang bật trong Litematica.",
+  "litematic_autobuild.start": "Bắt đầu xây từ Y=%s đến Y=%s",
+  "litematic_autobuild.break_on": "Tự phá block sai: BẬT",
+  "litematic_autobuild.break_off": "Tự phá block sai: TẮT",
+  "litematic_autobuild.skip": "Bỏ qua phần còn lại của tầng Y=%s",
+  "litematic_autobuild.place_failed": "Đặt thất bại nhiều lần tại %s (server có thể đang chặn).",
+  "litematic_autobuild.done": "Hoàn thành!",
+  "litematic_autobuild.layer_done": "Xong tầng Y=%s",
+  "litematic_autobuild.missing": "Tạm dừng ở Y=%s, thiếu: %s",
+  "litematic_autobuild.stuck": "Bị kẹt ở Y=%s. Hãy lại gần hoặc gõ /xay boqua",
+  "litematic_autobuild.no_break": "Không phá block sai tại %s",
+  "litematic_autobuild.need_scaffold": "Cần đất, đá cuội hoặc netherrack để bắc lên.",
+  "litematic_autobuild.cant_place": "Chưa đặt được block tại %s (không có chỗ đứng hoặc mặt tựa phù hợp)."
+}
