@@ -1,0 +1,40 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = 'com.autobuild'
+
+base {
+    archivesName = 'litematic-autobuild'
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+processResources {
+    // GitHub Actions tu cung cap ten repo va chu repo
+    def repo = System.getenv('GITHUB_REPOSITORY')
+    def props = [
+        version : project.version,
+        repo_url: repo ? "https://github.com/${repo}" : 'https://github.com',
+        author  : System.getenv('GITHUB_REPOSITORY_OWNER') ?: 'unknown'
+    ]
+    inputs.properties props
+    filesMatching('fabric.mod.json') {
+        expand props
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    from('LICENSE')
+}
