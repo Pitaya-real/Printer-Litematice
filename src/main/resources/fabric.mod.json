@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "litematic_autobuild",
+  "version": "${version}",
+  "name": "Litematic AutoBuild",
+  "description": "Builds the selected Litematica placement layer by layer.",
+  "authors": ["${author}"],
+  "license": "MIT",
+  "contact": { "homepage": "${repo_url}", "sources": "${repo_url}", "issues": "${repo_url}/issues" },
+  "icon": "assets/litematic_autobuild/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.autobuild.AutoBuildClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21",
+    "fabric-api": "*", "litematica": "*", "malilib": "*"
+  }
+}
